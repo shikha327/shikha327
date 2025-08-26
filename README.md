@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👩‍💻 Hi, I'm Shikha  
 
-<!--
-**shikha327/shikha327** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | 💻 Aspiring Software Developer | 🚀 AI & Web Tech Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 About Me
+- 🔹 Passionate about **coding, AI/ML, and Web Development**
+- 🔹 Skilled in **C, C++, Java, Python, and SQL (DBMS)**
+- 🔹 Currently building projects to strengthen my **AI/ML & Full-Stack skills**
+- 🔹 Open to **internship opportunities** and **collaborations**
+
+---
+
+## 🛠️ Skills
+- **Languages:** C, C++, Java, Python, SQL  
+- **Databases:** MySQL, DBMS concepts  
+- **Areas of Interest:** Artificial Intelligence, Machine Learning, Web Development  
+- **Tools & Platforms:** Git, GitHub, VS Code, Eclipse, IDLE  
+
+---
+
+## 📌 Featured Projects
+🔹 [Sentiment Analysis Tool](#) – A simple Python project that detects Positive/Negative/Neutral text using NLP  
+
+---
+## 📫 Connect with Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/shikha-jha-aa3aab2a3/)
+- 📧 Email: shikhajhashikhajha612@gmail.com  
+
+---
+
+⭐️ *“Always learning, always building.”* 🚀  
+
+
